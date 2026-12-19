@@ -637,36 +637,32 @@ section {
 }
 
 
-/* CERTIFICATES */
-
-.certificate-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+/* Certificates & Achievements - same style as Education */
+.certificate-card {
+    background: var(--light-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.certificate-info {
-    padding: 30px;
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(72, 33, 45, 0.12);
 }
 
-.certificate-info h3 {
-    margin-top: 15px;
+.certificate-card h3 {
+    color: var(--burgundy);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
 }
 
-.certificate-info ul {
-    padding-left: 20px;
+.certificate-card p {
     color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 8px;
 }
-
-.certificate-info li {
-    padding: 6px 0;
-}
-
-.certificate-more {
-    text-align: center;
-    margin-top: 30px;
-}
-
 
 /* CONTACT - TWO COLUMN LAYOUT */
 
