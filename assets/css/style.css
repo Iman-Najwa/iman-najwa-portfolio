@@ -1,7 +1,8 @@
+
 /* =====================================
    IMAN NAJWA - PORTFOLIO STYLES
+   Beige & Warm Taupe Theme
 ===================================== */
-
 
 :root {
     --background: #F8F5F0;
@@ -16,6 +17,7 @@
     --shadow: 0 8px 25px rgba(98, 86, 75, 0.08);
 }
 
+/* General Reset */
 
 * {
     margin: 0;
@@ -34,10 +36,11 @@ body {
 a {
     color: var(--accent);
     text-decoration: none;
+    transition: 0.3s;
 }
 
 a:hover {
-    color: var(--dark-purple);
+    color: var(--dark-taupe);
 }
 
 .container {
@@ -45,8 +48,6 @@ a:hover {
     max-width: 1150px;
     margin: auto;
 }
-
-
 
 /* Header and Navigation */
 
@@ -56,7 +57,7 @@ header {
     top: 0;
     z-index: 1000;
     box-shadow: 0 2px 12px rgba(98, 86, 75, 0.08);
-    border-bottom: 1px solid #E8DED0;
+    border-bottom: 1px solid var(--beige);
 }
 
 nav {
@@ -118,7 +119,7 @@ section {
     min-height: 85vh;
     display: flex;
     align-items: center;
-    background: linear-gradient(135deg, #F8F5F0, #E8DED0);
+    background: linear-gradient(135deg, var(--ivory), var(--beige));
 }
 
 .hero-content {
@@ -128,7 +129,7 @@ section {
 .hero h1 {
     font-size: clamp(2.4rem, 6vw, 4rem);
     line-height: 1.2;
-    color: #39342F;
+    color: var(--text);
     margin-bottom: 20px;
 }
 
@@ -140,8 +141,10 @@ section {
     font-size: 1.1rem;
     max-width: 650px;
     margin-bottom: 28px;
-    color: #62564B;
+    color: var(--dark-taupe);
 }
+
+/* Hero Buttons */
 
 .hero-buttons {
     display: flex;
@@ -158,24 +161,24 @@ section {
 }
 
 .btn-primary {
-    background: #9B8875;
+    background: var(--accent);
     color: var(--white);
 }
 
 .btn-primary:hover {
-    background: #62564B;
+    background: var(--dark-taupe);
     color: var(--white);
     transform: translateY(-2px);
 }
 
 .btn-outline {
-    border: 1px solid #9B8875;
-    color: #62564B;
+    border: 1px solid var(--accent);
+    color: var(--dark-taupe);
 }
 
 .btn-outline:hover {
-    background: #E8DED0;
-    color: #39342F;
+    background: var(--beige);
+    color: var(--text);
 }
 
 /* Cards and Layouts */
@@ -197,7 +200,7 @@ section {
     padding: 28px;
     border-radius: 12px;
     box-shadow: var(--shadow);
-    border: 1px solid #E8DED0;
+    border: 1px solid var(--beige);
     transition: 0.3s;
 }
 
@@ -212,7 +215,7 @@ section {
 }
 
 .card p {
-    color: #62564B;
+    color: var(--dark-taupe);
 }
 
 .card ul {
@@ -229,8 +232,8 @@ section {
 
 .skill-tag {
     display: inline-block;
-    background: #E8DED0;
-    color: #62564B;
+    background: var(--beige);
+    color: var(--dark-taupe);
     padding: 7px 14px;
     margin: 5px;
     border-radius: 6px;
@@ -246,7 +249,13 @@ section {
     overflow: hidden;
     box-shadow: var(--shadow);
     padding: 28px;
-    border: 1px solid #E8DED0;
+    border: 1px solid var(--beige);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(98, 86, 75, 0.12);
 }
 
 .project-card h3 {
@@ -269,14 +278,14 @@ section {
     padding: 14px 18px;
     border-radius: 8px;
     margin-top: 12px;
-    color: #62564B;
+    color: var(--dark-taupe);
     font-weight: 500;
     transition: 0.3s;
 }
 
 .document-link:hover {
-    background: #D6C8B8;
-    color: #39342F;
+    background: var(--light-taupe);
+    color: var(--text);
     transform: translateX(4px);
 }
 
@@ -288,6 +297,7 @@ section {
     border-radius: 12px;
     text-align: center;
     box-shadow: var(--shadow);
+    border: 1px solid var(--beige);
 }
 
 .contact-box p {
@@ -297,7 +307,7 @@ section {
 /* Footer */
 
 footer {
-    background: #62564B;
+    background: var(--dark-taupe);
     color: var(--white);
     text-align: center;
     padding: 25px 15px;
