@@ -1,222 +1,256 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nur Iman Najwa Binti Zahri - Software Engineering student and aspiring Software Testing and Quality Assurance professional.">
-    <title>Nur Iman Najwa | Personal Portfolio</title>
+    <title>Nur Iman Najwa | Portfolio</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
 
-<header>
-    <nav class="container">
-        <a href="#home" class="logo">IN.</a>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">IMAN<span>.</span></a>
 
-        <button class="menu-toggle" aria-label="Open navigation"
-                aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#testing">QA Portfolio</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#testing">QA Portfolio</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<main>
+    <main>
 
-    <!-- 01. HOME -->
-    <section class="hero" id="home">
-        <div class="container hero-container">
+        <!-- Hero -->
+        <section class="hero section" id="home">
+            <div class="hero-decoration hero-decoration-one"></div>
+            <div class="hero-decoration hero-decoration-two"></div>
 
-            <div class="hero-content">
-                <p class="welcome-text">WELCOME TO MY PORTFOLIO</p>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
-                <h1>I'm Nur Iman Najwa Binti Zahri</h1>
+                    <h1>
+                        I'm Nur Iman<br>
+                        <span>Najwa Binti Zahri</span>
+                    </h1>
 
-                <h3>Software Engineering Student</h3>
+                    <h2>Software Engineering Student</h2>
 
-                <p class="hero-description">
-                    Aspiring Software Testing and Quality Assurance
-                    Professional with an interest in software development,
-                    testing and creating reliable digital solutions.
-                </p>
+                    <p class="hero-description">
+                        Aspiring Software Testing and Quality Assurance Professional
+                        with an interest in software development, testing and creating
+                        reliable digital solutions.
+                    </p>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
-                </div>
-
-                <div class="hero-social">
-                    <a href="https://www.linkedin.com/in/iman-najwa-"
-                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                    <a href="https://github.com/Iman-Najwa"
-                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                </div>
-            </div>
-
-            <div class="hero-visual">
-                <div class="hero-image-frame">
-                    <img src="assets/images/profile.png"
-                         alt="Nur Iman Najwa Binti Zahri">
-                </div>
-                <div class="hero-image-caption">
-                    <span>SOFTWARE ENGINEERING</span>
-                    <span>CREATIVE · CURIOUS · DETAIL-ORIENTED</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-<!-- BEYOND THE CODE -->
-<section id="journey" class="journey-section">
-    <div class="container journey-container">
-
-        <div class="journey-image">
-            <img src="assets/images/profile.png"
-                 alt="Nur Iman Najwa Binti Zahri">
-        </div>
-
-        <div class="journey-content">
-            <p class="section-label">BEYOND THE CODE</p>
-
-            <h2>A Little About My Journey.</h2>
-
-            <p>
-                I'm a Software Engineering student who enjoys exploring
-                technology, learning new things and solving problems.
-                Through my academic projects and internship experience,
-                I've developed an interest in software testing and
-                quality assurance.
-            </p>
-
-            <div class="journey-highlights">
-                <span>Curious Learner</span>
-                <span>Detail-Oriented</span>
-                <span>Always Growing</span>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-    <!-- 02. SKILLS -->
-    <section id="skills" class="light-section">
-        <div class="container">
-
-            <div class="section-title">
-                <p class="section-label">02. SKILLS</p>
-                <h2>Technical Skills</h2>
-                <p>What I Bring to You?</p>
-            </div>
-
-            <div class="technical-grid">
-
-                <article class="skill-card">
-                    <span class="skill-index">01 / DESIGN</span>
-                    <div class="skill-icon">✳</div>
-                    <h3>Design</h3>
-                    <p>Creating thoughtful and user-friendly digital experiences.</p>
-                    <div class="skill-tags">
-                        <span>UI/UX Design</span>
-                        <span>Figma</span>
-                        <span>Wireframes</span>
-                        <span>Prototyping</span>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Get in Touch</a>
                     </div>
-                </article>
 
-                <article class="skill-card">
-                    <span class="skill-index">02 / WEB</span>
-                    <div class="skill-icon">&lt;/&gt;</div>
-                    <h3>Web Development</h3>
-                    <p>Building and styling functional web experiences.</p>
-                    <div class="skill-tags">
-                        <span>PHP</span>
-                        <span>ASP.NET</span>
-                        <span>HTML</span>
-                        <span>CSS</span>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/iman-najwa-"
+                           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+                        <a href="https://github.com/Iman-Najwa"
+                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                     </div>
-                </article>
-
-                <article class="skill-card">
-                    <span class="skill-index">03 / MOBILE</span>
-                    <div class="skill-icon">▯</div>
-                    <h3>Mobile Development</h3>
-                    <p>Exploring tools for cross-platform mobile development.</p>
-                    <div class="skill-tags">
-                        <span>Flutter</span>
-                        <span>Dart</span>
-                        <span>Firebase</span>
-                    </div>
-                </article>
-
-            </div>
-
-            <div class="soft-skills">
-                <div class="soft-skills-heading">
-                    <span class="section-label">BEYOND TECHNICAL KNOWLEDGE</span>
-                    <h3>Soft Skills</h3>
-                    <p>Personal qualities I bring to a team and workplace.</p>
                 </div>
 
-                <div class="soft-skill-tags">
-                    <span>Teamwork</span>
-                    <span>Time Management</span>
-                    <span>Responsibility</span>
-                    <span>Problem-Solving</span>
-                    <span>Flexibility</span>
-                    <span>Adaptability</span>
-                    <span>Empathy</span>
-                    <span>Communication</span>
-                    <span>Attention to Detail</span>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="hero-art-circle"></div>
+                    <div class="hero-art-card">
+                        <span class="art-label">MY FOCUS</span>
+                        <h3>Quality<br>in every<br>detail.</h3>
+                        <div class="art-line"></div>
+                        <p>TEST · LEARN · IMPROVE</p>
+                    </div>
+                    <span class="art-number">01 / PORTFOLIO</span>
                 </div>
             </div>
 
-        </div>
-    </section>
-
-
-    <!-- 03. ACADEMIC PROJECTS -->
-    <section id="projects" class="projects-section">
-        <div class="container">
-
-            <div class="section-title">
-                <p class="section-label">03. ACADEMIC PROJECTS</p>
-                <h2>Projects & Case Studies</h2>
-                <p>A selection of projects I've worked on.</p>
+            <div class="hero-bottom container">
+                <span>SOFTWARE ENGINEERING</span>
+                <span>TESTING & QUALITY ASSURANCE</span>
+                <span>CONTINUOUS LEARNING</span>
             </div>
+        </section>
 
-            <div class="project-showcase">
+        <!-- Beyond the Code -->
+        <section class="journey section" id="journey">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">BEYOND THE CODE</p>
+                    <h2>A Little About <span>My Journey.</span></h2>
+                    <p>
+                        A look at my background, strengths and the areas
+                        I am interested in exploring.
+                    </p>
+                </div>
+
+                <div class="journey-timeline">
+
+                    <article class="journey-item">
+                        <span class="journey-number">01</span>
+                        <div>
+                            <p class="journey-label">MY JOURNEY</p>
+                            <h3>Building My Foundation</h3>
+                            <p>Software Engineering · UniKL MIIT</p>
+                        </div>
+                    </article>
+
+                    <article class="journey-item">
+                        <span class="journey-number">02</span>
+                        <div>
+                            <p class="journey-label">MY EXPERIENCE</p>
+                            <h3>Learning Through Experience</h3>
+                            <p>IT Internship · AEON</p>
+                        </div>
+                    </article>
+
+                    <article class="journey-item">
+                        <span class="journey-number">03</span>
+                        <div>
+                            <p class="journey-label">MY STRENGTHS</p>
+                            <h3>How I Work</h3>
+                            <p>Teamwork · Adaptability · Communication · Detail-oriented</p>
+                        </div>
+                    </article>
+
+                    <article class="journey-item">
+                        <span class="journey-number">04</span>
+                        <div>
+                            <p class="journey-label">MY INTEREST</p>
+                            <h3>What Drives Me</h3>
+                            <p>Software Testing · Quality Assurance</p>
+                        </div>
+                    </article>
+
+                    <article class="journey-item">
+                        <span class="journey-number">05</span>
+                        <div>
+                            <p class="journey-label">MY NEXT CHAPTER</p>
+                            <h3>Always Moving Forward</h3>
+                            <p>Learning · Improving · Growing</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="skills section section-light" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I CAN DO</p>
+                    <h2>Skills & <span>Capabilities.</span></h2>
+                    <p>
+                        A collection of technical knowledge and personal
+                        strengths developed through learning and projects.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <span class="skill-number">01</span>
+                        <div class="skill-icon">✳</div>
+                        <h3>Design</h3>
+                        <p>Creating layouts and planning user experiences.</p>
+                        <div class="skill-tags">
+                            <span>UI/UX Design</span>
+                            <span>Figma</span>
+                            <span>Wireframes</span>
+                            <span>Prototyping</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card skill-card-featured">
+                        <span class="skill-number">02</span>
+                        <div class="skill-icon">⌘</div>
+                        <h3>Web Development</h3>
+                        <p>Building and developing web-based solutions.</p>
+                        <div class="skill-tags">
+                            <span>PHP</span>
+                            <span>ASP.NET</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">03</span>
+                        <div class="skill-icon">▣</div>
+                        <h3>Mobile Development</h3>
+                        <p>Exploring mobile application development.</p>
+                        <div class="skill-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Firebase</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="soft-skills">
+                    <div>
+                        <p class="eyebrow">BEYOND TECHNICAL SKILLS</p>
+                        <h3>Personal Strengths</h3>
+                    </div>
+
+                    <div class="soft-skill-list">
+                        <span>Teamwork</span>
+                        <span>Time Management</span>
+                        <span>Responsibility</span>
+                        <span>Problem-Solving</span>
+                        <span>Flexibility</span>
+                        <span>Adaptability</span>
+                        <span>Empathy</span>
+                        <span>Communication</span>
+                        <span>Attention to Detail</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Projects I've <span>Worked On.</span></h2>
+                    <p>
+                        A selection of projects that reflect my learning
+                        and development journey.
+                    </p>
+                </div>
 
                 <div class="project-slider" id="projectSlider">
 
                     <article class="project-slide active">
                         <div class="project-preview">
                             <img src="assets/images/hyvera.png"
-                                 alt="HYVERA project preview">
+                                 alt="HYVERA Health Monitoring System">
                         </div>
 
-                        <div class="project-details">
-                            <span class="project-category">WEB DEVELOPMENT</span>
-                            <span class="project-count">PROJECT 01 / 02</span>
-
+                        <div class="project-info">
+                            <p class="project-category">01 / WEB DEVELOPMENT</p>
                             <h3>HYVERA – Health Monitoring System</h3>
-
                             <p>
-                                A web-based health monitoring system for
-                                recording blood pressure and supporting
-                                patient-doctor communication.
+                                A web-based health monitoring system designed
+                                to record blood pressure readings and support
+                                communication between patients and doctors.
                             </p>
 
                             <div class="project-tags">
@@ -225,28 +259,25 @@
                                 <span>JavaScript</span>
                             </div>
 
-                            <a href="03-Projects/hyvera.html"
-                               class="text-link">View Case Study ↗</a>
+                            <a href="03-Projects/hyvera.html" class="text-link">
+                                Explore Project ↗
+                            </a>
                         </div>
                     </article>
-
 
                     <article class="project-slide">
                         <div class="project-preview">
                             <img src="assets/images/pastrybean.png"
-                                 alt="PastryBean project preview">
+                                 alt="PastryBean food ordering website">
                         </div>
 
-                        <div class="project-details">
-                            <span class="project-category">WEBSITE DEVELOPMENT</span>
-                            <span class="project-count">PROJECT 02 / 02</span>
-
+                        <div class="project-info">
+                            <p class="project-category">02 / WEB DEVELOPMENT</p>
                             <h3>PastryBean.Co – Food Ordering Website</h3>
-
                             <p>
-                                A responsive food ordering website developed
-                                to showcase pastry products and support
-                                online ordering.
+                                A responsive food ordering website that
+                                showcases pastries and provides an online
+                                ordering experience.
                             </p>
 
                             <div class="project-tags">
@@ -254,293 +285,265 @@
                                 <span>Visual Studio</span>
                             </div>
 
-                            <a href="03-Projects/pastrybean.html"
-                               class="text-link">View Case Study ↗</a>
+                            <a href="03-Projects/pastrybean.html" class="text-link">
+                                Explore Project ↗
+                            </a>
                         </div>
                     </article>
 
                 </div>
 
                 <div class="project-controls">
-                    <p id="projectStatus" aria-live="polite">01 / 02</p>
+                    <div class="project-status" id="projectStatus">01 / 02</div>
 
                     <div class="project-arrows">
-                        <button type="button" id="prevProject"
-                                aria-label="Previous project">←</button>
-                        <button type="button" id="nextProject"
-                                aria-label="Next project">→</button>
+                        <button id="prevProject" aria-label="Previous project">←</button>
+                        <button id="nextProject" aria-label="Next project">→</button>
                     </div>
                 </div>
-
             </div>
-        </div>
-    </section>
+        </section>
 
+        <!-- QA Portfolio -->
+        <section class="testing section section-light" id="testing">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">TESTING & QUALITY ASSURANCE</p>
+                    <h2>My QA <span>Portfolio.</span></h2>
+                    <p>
+                        Documentation demonstrating my understanding
+                        of software testing fundamentals.
+                    </p>
+                </div>
 
-    <!-- QA PORTFOLIO -->
-    <section id="testing" class="light-section">
-        <div class="container">
+                <div class="qa-grid">
 
-            <div class="section-title">
-                <p class="section-label">QUALITY ASSURANCE</p>
-                <h2>Software Testing Portfolio</h2>
-                <p>
-                    Sample testing documents demonstrating my understanding
-                    of software quality assurance.
+                    <a href="02-Testing-Fundamentals/test-plan.html" class="qa-card">
+                        <span class="qa-icon">01</span>
+                        <div>
+                            <p>DOCUMENTATION</p>
+                            <h3>Test Plan</h3>
+                            <span>View document ↗</span>
+                        </div>
+                    </a>
+
+                    <a href="02-Testing-Fundamentals/test-cases.html" class="qa-card">
+                        <span class="qa-icon">02</span>
+                        <div>
+                            <p>TEST DESIGN</p>
+                            <h3>Test Cases</h3>
+                            <span>View document ↗</span>
+                        </div>
+                    </a>
+
+                    <a href="02-Testing-Fundamentals/bug-reports.html" class="qa-card">
+                        <span class="qa-icon">03</span>
+                        <div>
+                            <p>ISSUE TRACKING</p>
+                            <h3>Bug Reports</h3>
+                            <span>View document ↗</span>
+                        </div>
+                    </a>
+
+                    <a href="02-Testing-Fundamentals/test-summary.html" class="qa-card">
+                        <span class="qa-icon">04</span>
+                        <div>
+                            <p>TEST RESULTS</p>
+                            <h3>Test Summary</h3>
+                            <span>View document ↗</span>
+                        </div>
+                    </a>
+
+                </div>
+
+                <p class="qa-note">
+                    Note: Sample test cases are not executed on a live application.
                 </p>
             </div>
+        </section>
 
-            <div class="qa-grid">
+        <!-- Certificates -->
+        <section class="certificates section" id="certificates">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">LEARNING & ACHIEVEMENTS</p>
+                    <h2>Certificates & <span>Recognition.</span></h2>
+                    <p>
+                        Learning milestones and achievements collected
+                        throughout my academic journey.
+                    </p>
+                </div>
 
-                <article class="qa-card">
-                    <span class="qa-number">01</span>
-                    <div class="qa-icon">▤</div>
-                    <h3>Test Plan</h3>
-                    <p>Testing scope, approach, environment and criteria.</p>
-                    <a href="02-Testing-Fundamentals/test-plan.html"
-                       class="text-link">View Document ↗</a>
-                </article>
+                <div class="certificate-grid">
 
-                <article class="qa-card">
-                    <span class="qa-number">02</span>
-                    <div class="qa-icon">☑</div>
-                    <h3>Test Cases</h3>
-                    <p>Test scenarios, steps and expected results.</p>
-                    <a href="02-Testing-Fundamentals/test-cases.html"
-                       class="text-link">View Document ↗</a>
-                </article>
-
-                <article class="qa-card">
-                    <span class="qa-number">03</span>
-                    <div class="qa-icon">⌕</div>
-                    <h3>Bug Reports</h3>
-                    <p>Examples of software defect documentation.</p>
-                    <a href="02-Testing-Fundamentals/bug-reports.html"
-                       class="text-link">View Document ↗</a>
-                </article>
-
-                <article class="qa-card">
-                    <span class="qa-number">04</span>
-                    <div class="qa-icon">▥</div>
-                    <h3>Test Summary</h3>
-                    <p>Overview of test cases and reported defects.</p>
-                    <a href="02-Testing-Fundamentals/test-summary.html"
-                       class="text-link">View Document ↗</a>
-                </article>
-
-            </div>
-
-            <p class="testing-note">
-                These are portfolio practice documents. The sample test cases
-                have not been executed on a live application.
-            </p>
-
-        </div>
-    </section>
-
-
-    <!-- 04. CERTIFICATES & ACHIEVEMENTS -->
-    <section id="certificates">
-        <div class="container">
-
-            <div class="section-title">
-                <p class="section-label">04. MILESTONES</p>
-                <h2>Certificates & Achievements</h2>
-                <p>Learning experiences and academic recognition.</p>
-            </div>
-
-            <div class="achievement-grid">
-
-                <article class="achievement-card">
-                    <span class="achievement-symbol">✦</span>
-                    <div>
+                    <article class="certificate-card">
+                        <span class="certificate-mark">✦</span>
+                        <p>PROFESSIONAL DEVELOPMENT</p>
                         <h3>Google Project Management</h3>
-                        <p>7 Course Certificates</p>
-                    </div>
-                </article>
+                        <span>7 Course Certificates</span>
+                    </article>
 
-                <article class="achievement-card">
-                    <span class="achievement-symbol">⌘</span>
-                    <div>
-                        <h3>Python Programming</h3>
-                        <p>Programming Fundamentals Workshop</p>
-                    </div>
-                </article>
+                    <article class="certificate-card">
+                        <span class="certificate-mark">⌘</span>
+                        <p>TECHNICAL WORKSHOP</p>
+                        <h3>Python Programming Fundamentals</h3>
+                        <span>Workshop Certificate</span>
+                    </article>
 
-                <article class="achievement-card">
-                    <span class="achievement-symbol">⌥</span>
-                    <div>
+                    <article class="certificate-card">
+                        <span class="certificate-mark">↗</span>
+                        <p>TECHNICAL WORKSHOP</p>
                         <h3>GitHub Workshop</h3>
-                        <p>GitHub Workshop Certificate</p>
-                    </div>
-                </article>
+                        <span>Workshop Certificate</span>
+                    </article>
 
-                <article class="achievement-card">
-                    <span class="achievement-symbol">★</span>
-                    <div>
-                        <h3>Dean's List Award</h3>
-                        <p>Semesters 1, 2, 4 & 5</p>
-                    </div>
-                </article>
+                    <article class="certificate-card certificate-highlight">
+                        <span class="certificate-mark">★</span>
+                        <p>ACADEMIC ACHIEVEMENT</p>
+                        <h3>Dean's List</h3>
+                        <span>Semesters 1, 2, 4 & 5</span>
+                    </article>
 
+                </div>
+
+                <div class="center-button">
+                    <a href="04-certificates/certificates.html"
+                       class="btn btn-outline">
+                        View All Certificates ↗
+                    </a>
+                </div>
             </div>
+        </section>
 
-            <div class="certificate-more">
-                <a href="04-certificates/certificates.html"
-                   class="text-link">
-                    Explore All Certificates & Achievements ↗
-                </a>
+        <!-- Resume -->
+        <section class="resume section" id="resume">
+            <div class="container">
+                <div class="resume-panel">
+                    <div class="resume-copy">
+                        <p class="eyebrow">WANT TO KNOW MORE?</p>
+                        <h2>Let's take a look at my <span>resume.</span></h2>
+                        <p>
+                            Explore my resume for more information about
+                            my background, education, skills and experience.
+                        </p>
+
+                        <div class="resume-buttons">
+                            <a href="assets/resume/Iman-Najwa-Resume.pdf"
+                               target="_blank" class="btn btn-light">
+                                View Resume ↗
+                            </a>
+
+                            <a href="assets/resume/Iman-Najwa-Resume.pdf"
+                               download class="btn btn-resume-outline">
+                                Download PDF ↓
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="resume-art" aria-hidden="true">
+                        <div class="paper-sheet">
+                            <div class="paper-top"></div>
+                            <div class="paper-title"></div>
+                            <div class="paper-line"></div>
+                            <div class="paper-line short"></div>
+                            <div class="paper-section"></div>
+                            <div class="paper-line"></div>
+                            <div class="paper-line"></div>
+                            <div class="paper-line short"></div>
+                            <div class="paper-section"></div>
+                            <div class="paper-line"></div>
+                            <div class="paper-line short"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-        </div>
-    </section>
-
-
-    <!-- 05. RESUME -->
-    <section id="resume" class="resume-section light-section">
-        <div class="container">
-
-            <div class="resume-layout">
-
-                <div class="resume-copy">
-                    <p class="section-label">05. MY RESUME</p>
-                    <h2>A Little More About My Journey.</h2>
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Have a project or opportunity in <span>mind?</span></h2>
                     <p>
-                        Interested in learning more about my education,
-                        experience and qualifications? Explore my resume
-                        for a closer look at my background.
+                        Feel free to reach out. I would be happy to connect
+                        and discuss new opportunities.
                     </p>
+                </div>
 
-                    <div class="resume-buttons">
-                        <a href="assets/resume/Iman-Najwa-Resume.pdf"
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p class="eyebrow">GET IN TOUCH</p>
+                        <h3>I'd love to hear from you.</h3>
+
+                        <a href="mailto:imannajwazahri@gmail.com"
+                           class="contact-detail">
+                            <span>Email</span>
+                            imannajwazahri@gmail.com ↗
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/iman-najwa-"
                            target="_blank" rel="noopener noreferrer"
-                           class="btn btn-primary">View Resume ↗</a>
+                           class="contact-detail">
+                            <span>LinkedIn</span>
+                            Connect with me ↗
+                        </a>
 
-                        <a href="assets/resume/Iman-Najwa-Resume.pdf"
-                           download class="btn btn-outline">Download PDF ↓</a>
+                        <a href="https://github.com/Iman-Najwa"
+                           target="_blank" rel="noopener noreferrer"
+                           class="contact-detail">
+                            <span>GitHub</span>
+                            Explore my work ↗
+                        </a>
                     </div>
-                </div>
 
-                <div class="resume-visual">
-                    <div class="resume-paper">
-                        <div class="resume-paper-top">CURRICULUM VITAE</div>
-                        <div class="resume-paper-line short"></div>
-                        <div class="resume-paper-line"></div>
-                        <div class="resume-paper-heading"></div>
-                        <div class="resume-paper-line"></div>
-                        <div class="resume-paper-line"></div>
-                        <div class="resume-paper-line short"></div>
-                        <div class="resume-paper-heading"></div>
-                        <div class="resume-paper-line"></div>
-                        <div class="resume-paper-line short"></div>
-                        <div class="resume-paper-footer">NUR IMAN NAJWA</div>
-                    </div>
-                    <span class="resume-stamp">MY RESUME</span>
-                </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="visitorName">Your Name</label>
+                                <input type="text" id="visitorName"
+                                       placeholder="Enter your name" required>
+                            </div>
 
+                            <div class="form-group">
+                                <label for="visitorEmail">Your Email</label>
+                                <input type="email" id="visitorEmail"
+                                       placeholder="Enter your email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="visitorSubject">Subject</label>
+                            <input type="text" id="visitorSubject"
+                                   placeholder="Enter the subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="visitorMessage">Message</label>
+                            <textarea id="visitorMessage" rows="5"
+                                      placeholder="Write your message here..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message ↗
+                        </button>
+                    </form>
+                </div>
             </div>
+        </section>
 
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">IMAN<span>.</span></a>
+            <p>Designed & developed by Nur Iman Najwa Binti Zahri.</p>
+            <p>© <span id="year"></span> All rights reserved.</p>
         </div>
-    </section>
+    </footer>
 
-
-    <!-- 06. GET IN TOUCH -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-
-            <div class="contact-heading">
-                <p class="section-label">06. GET IN TOUCH</p>
-                <h2>Let's Start a Conversation.</h2>
-                <p>
-                    Have an opportunity, a project idea or simply want
-                    to connect? I'd be happy to hear from you.
-                </p>
-            </div>
-
-            <div class="contact-layout">
-
-                <div class="contact-info">
-                    <h3>Let's connect.</h3>
-                    <p>
-                        Feel free to reach out through email or connect
-                        with me on my professional platforms.
-                    </p>
-
-                    <div class="contact-item">
-                        <span class="contact-icon">✉</span>
-                        <div>
-                            <small>EMAIL</small>
-                            <a href="mailto:imannajwazahri@gmail.com">
-                                imannajwazahri@gmail.com
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <span class="contact-icon">in</span>
-                        <div>
-                            <small>LINKEDIN</small>
-                            <a href="https://www.linkedin.com/in/iman-najwa-"
-                               target="_blank" rel="noopener noreferrer">
-                                Visit my LinkedIn ↗
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <span class="contact-icon">⌘</span>
-                        <div>
-                            <small>GITHUB</small>
-                            <a href="https://github.com/Iman-Najwa"
-                               target="_blank" rel="noopener noreferrer">
-                                Visit my GitHub ↗
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form" id="contactForm">
-                    <label for="visitorName">Your Name</label>
-                    <input type="text" id="visitorName"
-                           placeholder="Enter your name" required>
-
-                    <label for="visitorEmail">Your Email</label>
-                    <input type="email" id="visitorEmail"
-                           placeholder="Enter your email" required>
-
-                    <label for="visitorSubject">Subject</label>
-                    <input type="text" id="visitorSubject"
-                           placeholder="What would you like to discuss?" required>
-
-                    <label for="visitorMessage">Message</label>
-                    <textarea id="visitorMessage" rows="5"
-                              placeholder="Write your message here..."
-                              required></textarea>
-
-                    <button type="submit" class="btn btn-primary">
-                        Send Message ↗
-                    </button>
-
-                    <p class="form-note">
-                        Your message will open in your email application.
-                    </p>
-                </form>
-
-            </div>
-        </div>
-    </section>
-
-</main>
-
-
-<footer>
-    <p>
-        © <span id="year"></span> Nur Iman Najwa Binti Zahri.
-        All rights reserved.
-    </p>
-    <p class="footer-note">Designed with care.</p>
-</footer>
-
-<script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 </html>
