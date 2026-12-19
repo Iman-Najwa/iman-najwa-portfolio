@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nur Iman Najwa | Software Testing Portfolio</title>
+  <meta name="description" content="Personal portfolio of Nur Iman Najwa, Software Engineering student and aspiring Software Tester.">
+
+  <style>
+    :root {
+      --background: #F8F5FF;
+      --surface: #FFFFFF;
+      --lavender: #EDE5F8;
+      --purple-light: #D8C8EE;
+      --purple: #9474C5;
+      --dark-purple: #51436F;
+      --text: #554D63;
+      --muted: #81778F;
+      --border: #E8DFF2;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(248,245,255,.95);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--dark-purple);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    .nav-links a:hover {
+      color: var(--purple);
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: var(--purple);
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1.15;
+      color: var(--dark-purple);
+      margin: 20px 0;
+    }
+
+    h1 span {
+      color: var(--purple);
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 23px;
+      border-radius: 30px;
+      background: var(--purple);
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--purple);
+      color: var(--dark-purple);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-title {
+      color: var(--dark-purple);
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 35px;
+      max-width: 650px;
+    }
+
+    .about-box, .card {
+      background: var(--surface);
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(81,67,111,.04);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card h3 {
+      color: var(--dark-purple);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      background: var(--lavender);
+      color: var(--dark-purple);
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .testing-links {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .testing-links a {
+      color: var(--purple);
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .testing-links a:hover {
+      text-decoration: underline;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--purple-light);
+      padding-left: 25px;
+    }
+
+    .timeline-item {
+      margin-bottom: 28px;
+    }
+
+    .timeline-item h3 {
+      color: var(--dark-purple);
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-box {
+      background: var(--lavender);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .contact-box h2 {
+      color: var(--dark-purple);
+      margin-bottom: 12px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px 0;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: 520px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">IN.</a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#testing">QA Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">Software Engineering Student</div>
+        <h1>Creating with purpose.<br>Testing with <span>confidence.</span></h1>
+        <p>
+          Hello! I'm Nur Iman Najwa, an aspiring Software Tester
+          with an interest in software quality assurance, web
+          development and creating reliable digital experiences.
+        </p>
+        <div class="buttons">
+          <a href="#projects" class="btn">Explore My Work</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-intro">A little introduction about my background and interests.</p>
+      <div class="about-box">
+        <p>
+          I am currently pursuing a Bachelor's Degree in Software
+          Engineering at Universiti Kuala Lumpur Malaysian Institute
+          of Information Technology (UniKL MIIT).
+        </p>
+        <br>
+        <p>
+          I am interested in software testing and quality assurance,
+          including test case preparation, functional testing,
+          identifying defects and documenting test results.
+          I enjoy learning new technologies and improving my
+          technical and problem-solving skills.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills & Expertise</h2>
+      <p class="section-intro">Technical knowledge and tools I have worked with.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Software Testing</h3>
+          <div class="tag-list">
+            <span class="tag">Functional Testing</span>
+            <span class="tag">Test Case Preparation</span>
+            <span class="tag">UAT</span>
+            <span class="tag">Bug Reporting</span>
+            <span class="tag">Retesting</span>
+            <span class="tag">Documentation</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Programming & Development</h3>
+          <div class="tag-list">
+            <span class="tag">JavaScript</span>
+            <span class="tag">PHP</span>
+            <span class="tag">C#</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">React.js</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Firebase</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Platforms</h3>
+          <div class="tag-list">
+            <span class="tag">GitHub</span>
+            <span class="tag">Visual Studio Code</span>
+            <span class="tag">NetBeans</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Microsoft Office</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Professional Skills</h3>
+          <div class="tag-list">
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Attention to Detail</span>
+            <span class="tag">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Academic Projects</h2>
+      <p class="section-intro">Selected projects from my Software Engineering studies.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>HYVERA</h3>
+          <p><strong>Personalized Hypertension Record in AI Powered Health Monitoring and Management System</strong></p>
+          <br>
+          <p>
+            A web-based health monitoring system developed to
+            support personal blood pressure record management,
+            doctor consultation and AI chatbot interaction.
+          </p>
+          <div class="tag-list">
+            <span class="tag">React.js</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Firestore</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>PastryBean.Co</h3>
+          <p><strong>Responsive Food Ordering Website</strong></p>
+          <br>
+          <p>
+            An academic web development project focused on
+            creating a responsive website for a food ordering
+            experience.
+          </p>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">Visual Studio</span>
+            <span class="tag">Web Development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testing">
+    <div class="container">
+      <h2 class="section-title">Software Testing Portfolio</h2>
+      <p class="section-intro">
+        Practice documentation demonstrating my understanding
+        of software testing fundamentals.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Login Testing Practice</h3>
+          <p>
+            A sample login testing exercise containing a test
+            plan, test cases, fictional bug reports and a
+            simulated test summary.
+          </p>
+          <div class="testing-links">
+            <a href="02-Testing-Fundamentals/test-plan.md">View Test Plan →</a>
+            <a href="02-Testing-Fundamentals/test-cases.md">View Test Cases →</a>
+            <a href="02-Testing-Fundamentals/bug-reports.md">View Bug Reports →</a>
+            <a href="02-Testing-Fundamentals/test-summary.md">View Test Summary →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>HYVERA Testing</h3>
+          <p>
+            Testing documentation for my academic health
+            monitoring web system. Project testing materials
+            will be added as they are prepared.
+          </p>
+          <div class="testing-links">
+            <a href="03-HYVERA-Testing/README.md">View HYVERA Testing →</a>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top:20px;color:#81778F;font-size:13px;">
+        Note: The login testing results are simulated practice
+        results, not results from a real application.
+      </p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-intro">My professional experience.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>IT Intern — AEON Co. (M) Bhd.</h3>
+          <p>October 2026 – Present</p>
+          <p>
+            Gaining practical exposure to a professional
+            working environment and developing my technical
+            and communication skills.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Bachelor's Degree in Software Engineering</h3>
+          <p>Universiti Kuala Lumpur Malaysian Institute of Information Technology (UniKL MIIT)</p>
+          <p>October 2023 – Present | CGPA: 3.53</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Foundation in Physical Sciences</h3>
+          <p>Kedah Matriculation College</p>
+          <p>July 2022 – July 2023 | CGPA: 3.63</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="container">
+      <h2 class="section-title">Certificates & Achievements</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Certifications & Workshops</h3>
+          <p>Google Project Management</p>
+          <p>Python Programming Fundamentals Workshop</p>
+          <p>GitHub Workshop</p>
+        </div>
+
+        <div class="card">
+          <h3>Academic Achievement</h3>
+          <p>Dean's List — Semesters 1, 2, 4 and 5</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Let's Connect</h2>
+        <p>
+          Thank you for visiting my portfolio.
+          Feel free to connect with me for professional opportunities.
+        </p>
+        <div class="buttons" style="justify-content:center;">
+          <a class="btn" href="mailto:imannajwazahri@gmail.com">Email Me</a>
+          <a class="btn secondary"
+             href="https://www.linkedin.com/in/iman-najwa-"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Nur Iman Najwa. All rights reserved.
+</footer>
+
+</body>
+</html>
