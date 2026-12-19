@@ -44,14 +44,15 @@ a:hover {
     margin: auto;
 }
 
+
 /* Navigation */
 
 header {
-    background: rgba(248, 245, 255, 0.95);
+    background: rgba(57, 32, 82, 0.97);
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 2px 15px rgba(81, 67, 111, 0.06);
+    box-shadow: 0 3px 15px rgba(57, 32, 82, 0.2);
 }
 
 nav {
@@ -65,7 +66,7 @@ nav {
 .logo {
     font-size: 1.35rem;
     font-weight: 800;
-    color: var(--dark-purple);
+    color: var(--white);
 }
 
 .nav-links {
@@ -76,14 +77,14 @@ nav {
 }
 
 .nav-links a {
-    color: var(--dark-purple);
+    color: var(--white);
     font-size: 0.9rem;
     font-weight: 600;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: var(--accent);
+    color: #D4C0EA;
 }
 
 /* General Sections */
@@ -104,7 +105,7 @@ section {
 }
 
 .section-title p {
-    color: #817394;
+    color: #665477;
 }
 
 /* Hero Section */
@@ -113,7 +114,7 @@ section {
     min-height: 85vh;
     display: flex;
     align-items: center;
-    background: linear-gradient(135deg, #F8F5FF, #EDE5F8);
+    background: linear-gradient(135deg, #D4C0EA, #946BC2, #7545AD);
 }
 
 .hero-content {
@@ -123,18 +124,19 @@ section {
 .hero h1 {
     font-size: clamp(2.4rem, 6vw, 4rem);
     line-height: 1.2;
-    color: var(--dark-purple);
+    color: #392052;
     margin-bottom: 20px;
 }
 
 .hero h1 span {
-    color: var(--accent);
+    color: var(--white);
 }
 
 .hero p {
     font-size: 1.1rem;
     max-width: 650px;
     margin-bottom: 28px;
+    color: #392052;
 }
 
 .hero-buttons {
@@ -152,23 +154,24 @@ section {
 }
 
 .btn-primary {
-    background: var(--accent);
+    background: #392052;
     color: var(--white);
 }
 
 .btn-primary:hover {
-    background: var(--dark-purple);
+    background: #7545AD;
     color: var(--white);
     transform: translateY(-3px);
 }
 
 .btn-outline {
-    border: 2px solid var(--accent);
-    color: var(--dark-purple);
+    border: 2px solid #392052;
+    color: #392052;
 }
 
 .btn-outline:hover {
-    background: var(--lavender);
+    background: #392052;
+    color: var(--white);
 }
 
 /* Cards and Layouts */
@@ -190,13 +193,13 @@ section {
     padding: 28px;
     border-radius: 18px;
     box-shadow: var(--shadow);
-    border: 1px solid #EEE7F7;
+    border: 1px solid #D4C0EA;
     transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(81, 67, 111, 0.13);
+    box-shadow: 0 12px 30px rgba(57, 32, 82, 0.2);
 }
 
 .card h3 {
@@ -205,7 +208,7 @@ section {
 }
 
 .card p {
-    color: #766A88;
+    color: #665477;
 }
 
 .card ul {
@@ -215,15 +218,15 @@ section {
 /* Alternate Section Background */
 
 .light-section {
-    background: var(--lavender);
+    background: #D4C0EA;
 }
 
 /* Skills */
 
 .skill-tag {
     display: inline-block;
-    background: var(--lavender);
-    color: var(--dark-purple);
+    background: #946BC2;
+    color: var(--white);
     padding: 7px 14px;
     margin: 5px;
     border-radius: 20px;
@@ -239,7 +242,7 @@ section {
     overflow: hidden;
     box-shadow: var(--shadow);
     padding: 28px;
-    border: 1px solid #EEE7F7;
+    border: 1px solid #D4C0EA;
 }
 
 .project-card h3 {
@@ -248,7 +251,7 @@ section {
 }
 
 .project-card .technology {
-    color: var(--accent);
+    color: #7545AD;
     font-size: 0.9rem;
     font-weight: 700;
     margin: 15px 0;
@@ -258,17 +261,18 @@ section {
 
 .document-link {
     display: block;
-    background: var(--lavender);
+    background: #D4C0EA;
     padding: 14px 18px;
     border-radius: 10px;
     margin-top: 12px;
-    color: var(--dark-purple);
+    color: #392052;
     font-weight: 600;
     transition: 0.3s;
 }
 
 .document-link:hover {
-    background: var(--light-purple);
+    background: #946BC2;
+    color: var(--white);
     transform: translateX(4px);
 }
 
@@ -289,7 +293,7 @@ section {
 /* Footer */
 
 footer {
-    background: var(--dark-purple);
+    background: #392052;
     color: var(--white);
     text-align: center;
     padding: 25px 15px;
@@ -335,3 +339,4 @@ footer p {
         align-items: flex-start;
     }
 }
+
