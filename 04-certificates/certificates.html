@@ -1,1 +1,254 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates & Achievements | Nur Iman Najwa</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <style>
+        .certificate-section {
+            padding: 60px 8%;
+        }
+
+        .certificate-section h2 {
+            color: var(--dark-purple);
+            margin-bottom: 12px;
+        }
+
+        .certificate-intro {
+            margin-bottom: 30px;
+        }
+
+        .certificate-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .certificate-card {
+            background: var(--white);
+            border: 1px solid var(--lavender);
+            border-radius: 14px;
+            padding: 15px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .certificate-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: contain;
+            cursor: pointer;
+            border-radius: 8px;
+            background: #f8f5fc;
+        }
+
+        .certificate-card h3 {
+            color: var(--dark-purple);
+            margin: 15px 0 8px;
+            font-size: 17px;
+        }
+
+        .certificate-card p {
+            font-size: 14px;
+            color: var(--text);
+        }
+
+        .certificate-card img:hover {
+            transform: scale(1.03);
+            transition: 0.3s;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+        }
+
+        .image-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            inset: 0;
+            background: rgba(20, 10, 30, 0.92);
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .image-modal img {
+            max-width: 95%;
+            max-height: 90vh;
+            object-fit: contain;
+        }
+
+        .image-modal span {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 38px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="../index.html" class="logo">Iman Najwa</a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#projects">Projects</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Certificates & Achievements</h1>
+        <p>My professional learning journey, workshops and academic achievements.</p>
+    </div>
+</section>
+
+<section class="certificate-section">
+    <h2>Google Project Management</h2>
+    <p class="certificate-intro">
+        Certificates earned through the Google Project Management learning programme.
+        Click any image to view it in a larger size.
+    </p>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-ALL.png"
+                 alt="Google Project Management combined certificate"
+                 onclick="openCertificate(this)">
+            <h3>Google Project Management</h3>
+            <p>Combined programme certificate.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-1.jpg" alt="Google Project Management Module 1" onclick="openCertificate(this)">
+            <h3>Project Management – Module 1</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-2.png" alt="Google Project Management Module 2" onclick="openCertificate(this)">
+            <h3>Project Management – Module 2</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-3.png" alt="Google Project Management Module 3" onclick="openCertificate(this)">
+            <h3>Project Management – Module 3</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-4.png" alt="Google Project Management Module 4" onclick="openCertificate(this)">
+            <h3>Project Management – Module 4</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-5.png" alt="Google Project Management Module 5" onclick="openCertificate(this)">
+            <h3>Project Management – Module 5</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-6.png" alt="Google Project Management Module 6" onclick="openCertificate(this)">
+            <h3>Project Management – Module 6</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/google-pm-module-7.png" alt="Google Project Management Module 7" onclick="openCertificate(this)">
+            <h3>Project Management – Module 7</h3>
+            <p>Google Project Management programme.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="certificate-section">
+    <h2>Workshops & Technical Learning</h2>
+    <p class="certificate-intro">Certificates from technical workshops and learning activities.</p>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/python-workshop.png" alt="Python Programming Fundamentals Workshop" onclick="openCertificate(this)">
+            <h3>Python Programming Fundamentals</h3>
+            <p>Workshop certificate.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/github-workshop.png" alt="GitHub Workshop" onclick="openCertificate(this)">
+            <h3>GitHub Workshop</h3>
+            <p>Workshop certificate.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="certificate-section">
+    <h2>Academic Achievements</h2>
+    <p class="certificate-intro">Dean's List recognition for academic performance.</p>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/dean-list-sem1.jpg" alt="Dean's List Semester 1" onclick="openCertificate(this)">
+            <h3>Dean's List – Semester 1</h3>
+            <p>Academic achievement.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/dean-list-sem2.jpg" alt="Dean's List Semester 2" onclick="openCertificate(this)">
+            <h3>Dean's List – Semester 2</h3>
+            <p>Academic achievement.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/dean-list-sem4.jpg" alt="Dean's List Semester 4" onclick="openCertificate(this)">
+            <h3>Dean's List – Semester 4</h3>
+            <p>Academic achievement.</p>
+        </div>
+
+        <div class="certificate-card">
+            <img src="../assets/certificates/dean-list-sem5.jpg" alt="Dean's List Semester 5" onclick="openCertificate(this)">
+            <h3>Dean's List – Semester 5</h3>
+            <p>Academic achievement.</p>
+        </div>
+
+    </div>
+
+    <a href="../index.html" class="btn btn-primary back-link">Back to Portfolio</a>
+</section>
+
+<div class="image-modal" id="certificateModal" onclick="closeCertificate()">
+    <span>&times;</span>
+    <img id="largeCertificate" src="" alt="Enlarged certificate">
+</div>
+
+<script>
+    function openCertificate(image) {
+        document.getElementById("certificateModal").style.display = "flex";
+        document.getElementById("largeCertificate").src = image.src;
+    }
+
+    function closeCertificate() {
+        document.getElementById("certificateModal").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
+
