@@ -50,6 +50,103 @@ a:hover {
 }
 
 
+/* ABOUT SECTION */
+.about-label {
+    color: var(--burgundy);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.about-intro {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.about-intro p {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.about-card {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.about-icon {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    color: var(--burgundy);
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.about-focus {
+    background: var(--burgundy);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.about-focus span {
+    color: var(--champagne);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-focus h3 {
+    color: var(--white);
+    margin: 12px 0;
+    font-size: 1.4rem;
+}
+
+.about-focus p {
+    color: var(--white);
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-card {
+        padding: 22px;
+    }
+
+    .about-focus {
+        padding: 24px;
+    }
+}
+
 
 /* Header Navigation Alignment */
 
