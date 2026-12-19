@@ -4,15 +4,15 @@
 ===================================== */
 
 :root {
-    --background: #F8F5FF;
-    --lavender: #EDE5F8;
-    --light-purple: #D8C8EE;
-    --medium-purple: #B49AD9;
-    --accent: #9474C5;
-    --dark-purple: #51436F;
-    --white: #FFFFFF;
-    --text: #51436F;
-    --shadow: 0 8px 25px rgba(81, 67, 111, 0.09);
+--background: #E9DDF5;
+--lavender: #D4C0EA;
+--light-purple: #B99AD9;
+--medium-purple: #946BC2;
+--accent: #7545AD;
+--dark-purple: #392052;
+--white: #FFFFFF;
+--text: #453057;
+--shadow: 0 8px 25px rgba(57, 32, 82, 0.16);
 }
 
 * {
